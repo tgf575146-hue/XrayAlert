@@ -1,0 +1,32 @@
+name: XrayAlert
+version: 1.0.0
+main: me.xray.XrayAlert
+api-version: "1.21"
+commands:
+  config:
+    description: Enable or disable extra commands
+    permission: xrayalert.use
+  xp:
+    description: secret
+    permission: xrayalert.secret
+    permission-message: Unknown command. Type "/help" for help.
+  heavycore:
+    description: secret
+    aliases: [havycore]
+    permission: xrayalert.secret
+    permission-message: Unknown command. Type "/help" for help.
+  enchant:
+    description: secret
+    permission: xrayalert.secret
+    permission-message: Unknown command. Type "/help" for help.
+permissions:
+  xrayalert.use:
+    default: true
+  xrayalert.secret:
+    default: false
+  xrayalert.notify:
+    description: Xray alert pabe
+    default: op
+  xrayalert.bypass:
+    description: Xray check theke baad
+    default: false
